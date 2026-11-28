@@ -6355,5 +6355,18 @@
     "reason": "pris_en_charge",
     "prenom": "Emmanuel",
     "nom": "Caradec"
+  },
+  {
+    "contact_id": "1843456",
+    "date": "2026-11-28T16:52:16.811503+00:00",
+    "owner_id": "",
+    "old_statut": "a_appeler",
+    "new_statut": "exclu",
+    "old_lead_status": null,
+    "new_lead_status": "UNQUALIFIED",
+    "old_classe": "D",
+    "reason": "pris_en_charge",
+    "prenom": "Annabelle",
+    "nom": "Texier"
   }
 ]
