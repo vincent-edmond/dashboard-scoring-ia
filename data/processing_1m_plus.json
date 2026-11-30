@@ -9072,5 +9072,31 @@
     "reason": "contact_recent",
     "prenom": "Valentin",
     "nom": null
+  },
+  {
+    "contact_id": "937519202494",
+    "date": "2026-11-30T07:32:39.687787+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Triage Call réservé",
+    "new_lead_status": "Triage Call réservé",
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Valery",
+    "nom": "Routaboul"
+  },
+  {
+    "contact_id": "941139606759",
+    "date": "2026-11-30T07:32:39.687787+00:00",
+    "owner_id": "2132892735",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "P",
+    "nom": "W"
   }
 ]
