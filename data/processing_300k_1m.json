@@ -6745,5 +6745,83 @@
     "reason": "statut_change:None->Appel 1",
     "prenom": "Eden",
     "nom": "Carpentier"
+  },
+  {
+    "contact_id": "832950060219",
+    "date": "2026-12-01T15:32:35.268159+00:00",
+    "owner_id": "1727335875",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "C",
+    "reason": "contact_recent",
+    "prenom": "Philippe",
+    "nom": "Emmanuelidis"
+  },
+  {
+    "contact_id": "839887303878",
+    "date": "2026-12-01T15:32:35.268159+00:00",
+    "owner_id": "",
+    "old_statut": "a_appeler",
+    "new_statut": "exclu",
+    "old_lead_status": "BAD_TIMING",
+    "new_lead_status": "BAD_TIMING",
+    "old_classe": "C",
+    "reason": "pris_en_charge",
+    "prenom": "Mathieu",
+    "nom": "Chopin"
+  },
+  {
+    "contact_id": "939211716854",
+    "date": "2026-12-01T15:32:35.268159+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 5",
+    "new_lead_status": "ATTEMPTED_TO_CONTACT",
+    "old_classe": "D",
+    "reason": "statut_change:Appel 5->ATTEMPTED_TO_CONTACT",
+    "prenom": "Stephanie",
+    "nom": null
+  },
+  {
+    "contact_id": "939294396648",
+    "date": "2026-12-01T15:32:35.268159+00:00",
+    "owner_id": "926121198",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Triage Call réservé",
+    "new_lead_status": "Triage Call réservé",
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Celine",
+    "nom": "Pascal"
+  },
+  {
+    "contact_id": "940245113073",
+    "date": "2026-12-01T15:32:35.268159+00:00",
+    "owner_id": "35538805",
+    "old_statut": "a_appeler",
+    "new_statut": "exclu",
+    "old_lead_status": null,
+    "new_lead_status": "IN_PROGRESS",
+    "old_classe": "C",
+    "reason": "pris_en_charge",
+    "prenom": "Nicolas",
+    "nom": "Jean-Charles"
+  },
+  {
+    "contact_id": "940588249280",
+    "date": "2026-12-01T15:32:35.268159+00:00",
+    "owner_id": "1023675077",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Loyd",
+    "nom": "Miquel"
   }
 ]
