@@ -7759,5 +7759,31 @@
     "reason": "contact_recent",
     "prenom": "Philippe",
     "nom": "Comeyne"
+  },
+  {
+    "contact_id": "847919518910",
+    "date": "2026-12-06T13:13:08.667506+00:00",
+    "owner_id": "926121198",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "Remy",
+    "nom": "Robert"
+  },
+  {
+    "contact_id": "947045502194",
+    "date": "2026-12-06T13:13:08.667506+00:00",
+    "owner_id": "2132892735",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "C",
+    "reason": "contact_recent",
+    "prenom": "Philippe",
+    "nom": "Comeyne"
   }
 ]
