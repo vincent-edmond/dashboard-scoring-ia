@@ -12465,5 +12465,44 @@
     "reason": "contact_recent",
     "prenom": "Patrick",
     "nom": "Ricci"
+  },
+  {
+    "contact_id": "45214010322",
+    "date": "2026-12-07T07:28:51.743759+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "ATTEMPTED_TO_CONTACT",
+    "new_lead_status": "ATTEMPTED_TO_CONTACT",
+    "old_classe": "A",
+    "reason": "contact_recent",
+    "prenom": "Samira",
+    "nom": "Ammouri"
+  },
+  {
+    "contact_id": "943612507333",
+    "date": "2026-12-07T07:28:51.743759+00:00",
+    "owner_id": "37291528",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Vincent",
+    "nom": "Jardy"
+  },
+  {
+    "contact_id": "943978572005",
+    "date": "2026-12-07T07:28:51.743759+00:00",
+    "owner_id": "37291528",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "C",
+    "reason": "contact_recent",
+    "prenom": "Aymeric",
+    "nom": "Ouzet"
   }
 ]
