@@ -12985,5 +12985,70 @@
     "reason": "pris_en_charge",
     "prenom": "Laurine",
     "nom": "Streicher"
+  },
+  {
+    "contact_id": "939340702961",
+    "date": "2026-12-08T10:39:27.226340+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Triage Call réservé",
+    "new_lead_status": "Triage Call réservé",
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Bertand",
+    "nom": "Du Penhoat"
+  },
+  {
+    "contact_id": "941879603435",
+    "date": "2026-12-08T10:39:27.226340+00:00",
+    "owner_id": "37291528",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Laurent",
+    "nom": "Dhenin"
+  },
+  {
+    "contact_id": "942773111015",
+    "date": "2026-12-08T10:39:27.226340+00:00",
+    "owner_id": "35538805",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Ludovic",
+    "nom": "Lucas"
+  },
+  {
+    "contact_id": "943782265020",
+    "date": "2026-12-08T10:39:27.226340+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "exclu",
+    "old_lead_status": null,
+    "new_lead_status": "FUP 3M",
+    "old_classe": "B",
+    "reason": "pris_en_charge",
+    "prenom": "Jordan",
+    "nom": null
+  },
+  {
+    "contact_id": "945646996683",
+    "date": "2026-12-08T10:39:27.226340+00:00",
+    "owner_id": "2132892735",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "C",
+    "reason": "contact_recent",
+    "prenom": "Elie",
+    "nom": "Haddad"
   }
 ]
