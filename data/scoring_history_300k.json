@@ -2797,5 +2797,14 @@
     "a_relancer": 458,
     "recyclage": 2358,
     "a_appeler": 12083
+  },
+  {
+    "date": "2026-12-12T05:43:16.138282+00:00",
+    "lead_a": 4,
+    "lead_b": 63,
+    "lead_c": 316,
+    "a_relancer": 38,
+    "recyclage": 1109,
+    "a_appeler": 5298
   }
 ]
