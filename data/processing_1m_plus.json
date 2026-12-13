@@ -16547,5 +16547,31 @@
     "reason": "contact_recent",
     "prenom": "David",
     "nom": "Fontaine"
+  },
+  {
+    "contact_id": "939340702961",
+    "date": "2026-12-12T23:59:08.623409+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "exclu",
+    "old_lead_status": "Triage Call réservé",
+    "new_lead_status": "FUP 3M",
+    "old_classe": "B",
+    "reason": "pris_en_charge",
+    "prenom": "Bertand",
+    "nom": "Du Penhoat"
+  },
+  {
+    "contact_id": "947439670483",
+    "date": "2026-12-12T23:59:08.623409+00:00",
+    "owner_id": "926121198",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "C",
+    "reason": "contact_recent",
+    "prenom": "David",
+    "nom": "Fontaine"
   }
 ]
