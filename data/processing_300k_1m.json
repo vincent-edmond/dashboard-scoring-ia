@@ -9956,5 +9956,31 @@
     "reason": "contact_recent",
     "prenom": "Nathalie",
     "nom": "Pfaadt"
+  },
+  {
+    "contact_id": "214510000335",
+    "date": "2026-12-17T20:34:31.508365+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "Sophie",
+    "nom": ""
+  },
+  {
+    "contact_id": "305193692382",
+    "date": "2026-12-17T20:34:31.508365+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "C",
+    "reason": "contact_recent",
+    "prenom": "Nicolas",
+    "nom": "Devis"
   }
 ]
