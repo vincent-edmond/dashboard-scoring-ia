@@ -9943,5 +9943,18 @@
     "reason": "statut_change:None->Appel 1",
     "prenom": "Ludovic",
     "nom": "Sanchette"
+  },
+  {
+    "contact_id": "281549253841",
+    "date": "2026-12-17T15:07:56.454822+00:00",
+    "owner_id": "35538805",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 3",
+    "new_lead_status": "Appel 3",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "Nathalie",
+    "nom": "Pfaadt"
   }
 ]
