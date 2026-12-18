@@ -20434,5 +20434,18 @@
     "reason": "statut_change:Appel 2->Appel 3",
     "prenom": "Sophie",
     "nom": "Lucas"
+  },
+  {
+    "contact_id": "952653240518",
+    "date": "2026-12-18T20:32:14.232000+00:00",
+    "owner_id": "926121198",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": null,
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Félix",
+    "nom": "Mathis"
   }
 ]
