@@ -20447,5 +20447,18 @@
     "reason": "contact_recent",
     "prenom": "Félix",
     "nom": "Mathis"
+  },
+  {
+    "contact_id": "22755676881",
+    "date": "2026-12-19T14:04:10.520098+00:00",
+    "owner_id": "926121198",
+    "old_statut": "recyclage",
+    "new_statut": "exclu",
+    "old_lead_status": "IN_PROGRESS",
+    "new_lead_status": "IN_PROGRESS",
+    "old_classe": "D",
+    "reason": "pris_en_charge",
+    "prenom": "Anthony",
+    "nom": "HEURTIN"
   }
 ]
