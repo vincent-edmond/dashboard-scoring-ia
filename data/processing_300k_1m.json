@@ -9995,5 +9995,70 @@
     "reason": "contact_recent",
     "prenom": "Nadia",
     "nom": null
+  },
+  {
+    "contact_id": "697115",
+    "date": "2026-12-21T17:54:25.317613+00:00",
+    "owner_id": null,
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": null,
+    "new_lead_status": "Appel 1",
+    "old_classe": "D",
+    "reason": "statut_change:None->Appel 1",
+    "prenom": "Christophe",
+    "nom": "Mauduit"
+  },
+  {
+    "contact_id": "407379603703",
+    "date": "2026-12-21T17:54:25.317613+00:00",
+    "owner_id": null,
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 1",
+    "new_lead_status": "Appel 3",
+    "old_classe": "D",
+    "reason": "statut_change:Appel 1->Appel 3",
+    "prenom": "Michael",
+    "nom": null
+  },
+  {
+    "contact_id": "491396585715",
+    "date": "2026-12-21T17:54:25.317613+00:00",
+    "owner_id": null,
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 3",
+    "new_lead_status": "Appel 3",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "Nadia",
+    "nom": null
+  },
+  {
+    "contact_id": "521954962647",
+    "date": "2026-12-21T17:54:25.317613+00:00",
+    "owner_id": null,
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 1",
+    "new_lead_status": "Appel 3",
+    "old_classe": "D",
+    "reason": "statut_change:Appel 1->Appel 3",
+    "prenom": "Ludovic",
+    "nom": "Sanchette"
+  },
+  {
+    "contact_id": "595300910308",
+    "date": "2026-12-21T17:54:25.317613+00:00",
+    "owner_id": null,
+    "old_statut": "a_appeler",
+    "new_statut": "exclu",
+    "old_lead_status": null,
+    "new_lead_status": "BAD_TIMING",
+    "old_classe": "D",
+    "reason": "pris_en_charge",
+    "prenom": "Alexandre",
+    "nom": null
   }
 ]
