@@ -13388,5 +13388,18 @@
     "reason": "statut_change:None->Appel 2",
     "prenom": "Patrick",
     "nom": null
+  },
+  {
+    "contact_id": "634263822579",
+    "date": "2026-12-26T20:05:53.251033+00:00",
+    "owner_id": "35538805",
+    "old_statut": "a_appeler",
+    "new_statut": "exclu",
+    "old_lead_status": null,
+    "new_lead_status": "FUP 3M",
+    "old_classe": "A",
+    "reason": "pris_en_charge",
+    "prenom": "Stéphane",
+    "nom": "Perrin"
   }
 ]
