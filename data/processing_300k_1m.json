@@ -3807,5 +3807,18 @@
     "reason": "contact_recent",
     "prenom": "Mame",
     "nom": "Badiane"
+  },
+  {
+    "contact_id": "20364813503",
+    "date": "2026-12-29T22:13:25.001752+00:00",
+    "owner_id": "35538805",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "NICOLAS",
+    "nom": "SALOMON"
   }
 ]
