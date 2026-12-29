@@ -3794,5 +3794,18 @@
     "reason": "statut_change:Appel 1->Appel 2",
     "prenom": "Pierre Félix",
     "nom": null
+  },
+  {
+    "contact_id": "1971710",
+    "date": "2026-12-29T12:18:47.755919+00:00",
+    "owner_id": "37291528",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "Mame",
+    "nom": "Badiane"
   }
 ]
