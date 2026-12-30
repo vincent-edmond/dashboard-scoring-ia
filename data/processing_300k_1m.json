@@ -1,31 +1,5 @@
 [
   {
-    "contact_id": "663826951374",
-    "date": "2026-11-30T07:35:19.353131+00:00",
-    "owner_id": "926121198",
-    "old_statut": "a_appeler",
-    "new_statut": "a_appeler",
-    "old_lead_status": "ATTEMPTED_TO_CONTACT",
-    "new_lead_status": "ATTEMPTED_TO_CONTACT",
-    "old_classe": "D",
-    "reason": "contact_recent",
-    "prenom": "Sébastien",
-    "nom": "Sibra"
-  },
-  {
-    "contact_id": "832950060219",
-    "date": "2026-11-30T07:35:19.353131+00:00",
-    "owner_id": "1727335875",
-    "old_statut": "a_appeler",
-    "new_statut": "a_appeler",
-    "old_lead_status": null,
-    "new_lead_status": null,
-    "old_classe": "C",
-    "reason": "contact_recent",
-    "prenom": "Philippe",
-    "nom": "Emmanuelidis"
-  },
-  {
     "contact_id": "45117989075",
     "date": "2026-11-30T21:12:13.894517+00:00",
     "owner_id": "",
@@ -3820,5 +3794,44 @@
     "reason": "contact_recent",
     "prenom": "NICOLAS",
     "nom": "SALOMON"
+  },
+  {
+    "contact_id": "386759",
+    "date": "2026-12-30T16:05:02.809868+00:00",
+    "owner_id": "37291528",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "ATTEMPTED_TO_CONTACT",
+    "new_lead_status": "ATTEMPTED_TO_CONTACT",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "Jean-Eudes",
+    "nom": "Yahouedeou"
+  },
+  {
+    "contact_id": "1971710",
+    "date": "2026-12-30T16:05:02.809868+00:00",
+    "owner_id": "37291528",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "B",
+    "reason": "contact_recent",
+    "prenom": "Mame",
+    "nom": "Badiane"
+  },
+  {
+    "contact_id": "581269849313",
+    "date": "2026-12-30T16:05:02.809868+00:00",
+    "owner_id": "",
+    "old_statut": "recyclage",
+    "new_statut": "exclu",
+    "old_lead_status": "IN_PROGRESS",
+    "new_lead_status": "IN_PROGRESS",
+    "old_classe": "D",
+    "reason": "pris_en_charge",
+    "prenom": "Didier",
+    "nom": "Jambon"
   }
 ]
