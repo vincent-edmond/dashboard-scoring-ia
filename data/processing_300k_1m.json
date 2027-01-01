@@ -3417,5 +3417,31 @@
     "reason": "contact_recent",
     "prenom": "Jean-Eudes",
     "nom": "Yahouedeou"
+  },
+  {
+    "contact_id": "759608",
+    "date": "2027-01-01T01:27:37.275403+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 4",
+    "new_lead_status": "Appel 4",
+    "old_classe": "C",
+    "reason": "contact_recent",
+    "prenom": "Marc",
+    "nom": null
+  },
+  {
+    "contact_id": "488715988175",
+    "date": "2027-01-01T01:27:37.275403+00:00",
+    "owner_id": "40849699",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "Appel 2",
+    "new_lead_status": "Appel 2",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "D",
+    "nom": " "
   }
 ]
