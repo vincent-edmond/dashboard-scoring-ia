@@ -3443,5 +3443,18 @@
     "reason": "contact_recent",
     "prenom": "D",
     "nom": " "
+  },
+  {
+    "contact_id": "386759",
+    "date": "2027-01-01T12:33:54.666509+00:00",
+    "owner_id": "37291528",
+    "old_statut": "a_appeler",
+    "new_statut": "a_appeler",
+    "old_lead_status": "ATTEMPTED_TO_CONTACT",
+    "new_lead_status": "ATTEMPTED_TO_CONTACT",
+    "old_classe": "D",
+    "reason": "contact_recent",
+    "prenom": "Jean-Eudes",
+    "nom": "Yahouedeou"
   }
 ]
